@@ -1,12 +1,19 @@
-title: Vonge
+title: "Hamza Murad | Hamzesh"
+description: "Electrical Automation and control Student | Innovator | Future Entrepreneur | Founder of Laith Nexus"
+url: "https://hamzesh.me"   # your custom domain later
+author:
+  name: "Hamza Murad"
+  email: "hamzamurad4499@gmail.com"
+  github: "Hamza-ET"
+  linkedin: "https://linkedin.com/in/Hamza Murad"
+  telegram: "https://t.me/HAMZESHMU"
+  youtube: "https://youtube.com/@PACEX"
 
 plugins:
   - jekyll-bookshop
   - jekyll-sitemap
   - jekyll/tagging
 
-# Multiple bookshops can be used on one website,
-# or different production / staging locations.
 bookshop_locations:
   - ../component-library
 
